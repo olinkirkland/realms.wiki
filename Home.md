@@ -1,3 +1,3 @@
-#Menu
+# Menu
 * [Home][home]
 * [Buildings][buildings]
